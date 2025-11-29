@@ -1,0 +1,11 @@
+id,name,age,status,unit,admission_date,diagnosis
+1,John Doe,72,ICU,Cardiology,2024-05-15,Heart Failure
+2,Jane Smith,65,WARD,Orthopedics,2024-01-16,Hip Fracture
+3,Bob Johnson,45,ED,Emergency,2024-01-17,Chest Pain
+4,Alice Williams,78,ICU,Neurology,2024-01-18,Stroke
+5,Charlie Brown,55,WARD,General,2024-01-19,Pneumonia
+6,Diana Prince,68,ED,Emergency,2024-12-20,Abdominal Pain
+7,Eve Davis,82,ICU,Cardiology,2024-01-21,Cardiac Arrest
+8,Frank Miller,60,WARD,Orthopedics,2024-01-22,Knee Replacement
+9,Grace Lee,70,ICU,Pulmonary,2024-01-23,Respiratory Failure
+10,Henry Wilson,50,ED,Emergency,2024-03-24,Trauma
